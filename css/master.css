@@ -1,0 +1,1333 @@
+:root {
+    --main-color: #ff9800
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* تأثيرات الانتقال السلس للأقسام */
+.about-us, .skills, .gallery, .timeline, .features, .testimonials {
+    transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+    will-change: opacity, transform;
+}
+
+.container {
+    width: 1300px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: auto;
+}
+
+/* Start Settings Box  */
+.setting-box {
+    position: fixed;
+    left: -200px;
+    top: 0;
+    background-color: #ffffffcf;
+    width: 200px;
+    min-height: 100vh;
+    z-index: 10000;
+    transition: .3s;
+    will-change: left;
+}
+
+.open {
+    left: 0;
+    will-change: left;
+}
+
+.setting-box .toggle-setting {
+    position: absolute;
+    right: -30px;
+    top: 100px;
+    background-color: #ffffffcf;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    outline: none;
+    transition: background-color 0.3s ease;
+    will-change: background-color;
+}
+
+.setting-box .toggle-setting:focus {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 2px var(--main-color);
+    will-change: background-color;
+}
+
+.setting-box .toggle-setting .fa-gear {
+    padding: 8px 0;
+    width: 30px;
+}
+
+.setting-box .setting-container .option-box {
+    padding: 10px;
+    text-align: center;
+    background-color: #eee;
+    margin: 10px;
+}
+
+.setting-box .setting-container .option-box h4 {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.setting-box .setting-container .option-box .colors-list {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 13px 0 0;
+}
+
+.setting-box .setting-container .option-box .colors-list li {
+    width: 24px;
+    height: 24px;
+    background-color: #333;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: .5;
+    display: inline-block;
+    border: 2px solid transparent;
+}
+
+.setting-box .setting-container .option-box .colors-list li {
+    border-color: #ffffffcf;
+}
+
+.setting-box .setting-container .option-box .colors-list li:first-child {
+    background-color: #ff9800;
+}
+
+.setting-box .setting-container .option-box .colors-list li:nth-child(2) {
+    background-color: #e91e63;
+}
+
+.setting-box .setting-container .option-box .colors-list li:nth-child(3) {
+    background-color: #009688;
+}
+
+.setting-box .setting-container .option-box .colors-list li:nth-child(4) {
+    background-color: #03a9f4;
+}
+
+.setting-box .setting-container .option-box .colors-list li:nth-child(5) {
+    background-color: #4caf50;
+}
+
+.setting-box .setting-container .option-box .colors-list .active {
+    opacity: 1;
+}
+
+.setting-box .option-box .yes,
+.setting-box .option-box .no {
+    width: 50px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 10px;
+    display: inline-block;
+    font-size: 12px;
+    padding: 4px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    opacity: .5;
+    cursor: pointer;
+    text-align: center;
+}
+
+.setting-box .option-box span.active {
+    opacity: 1;
+
+}
+
+.setting-box .option-box .yes {
+    background-color: #009688;
+}
+
+.setting-box .option-box .no {
+    background-color: #e91e63;
+}
+
+.setting-box .reset-options{
+    background-color: #f44336;
+    border: none;
+    width: 178px;
+    margin: 10px auto;
+    display: block;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* End Settings Box  */
+/* Start Nav Bullets */
+.nav-bullets {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    z-index: 99999;
+    will-change: transform;
+}
+
+.nav-bullets .bullets {
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--main-color);
+    margin: 20px auto;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    outline: none;
+    will-change: transform, background-color;
+}
+
+.nav-bullets .bullets:focus {
+    box-shadow: 0 0 0 2px var(--main-color);
+    transform: scale(1.1);
+    will-change: transform;
+}
+
+.nav-bullets .bullets:hover,
+.nav-bullets .bullets.active {
+    transform: scale(1.2);
+    background-color: var(--main-color);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.nav-bullets .bullets:hover,
+.nav-bullets .bullets.active {
+    background-color: var(--main-color);
+    transform: scale(1.2);
+    will-change: transform, background-color;
+}
+
+.nav-bullets .bullets .tooltip::before {
+    content: "";
+    border-style: solid;
+    border-width: 10px;
+    border-color: transparent transparent transparent var(--main-color);
+    height: 0;
+    width: 0;
+    position: absolute;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.nav-bullets .bullets .tooltip {
+    background-color: var(--main-color);
+    width: 120px;
+    color: #fff;
+    padding: 8px 10px;
+    position: absolute;
+    right: 32px;
+    top: -10px;
+    cursor: default;
+    pointer-events: none;
+    display: none;
+    will-change: opacity;
+}
+
+.nav-bullets .bullets:hover .tooltip {
+    display: block;
+    will-change: opacity;
+}
+
+.nav-bullets .contact-bullet {
+    border-color: var(--main-color) !important;
+    box-shadow: 0 0 8px var(--main-color)44;
+    background: transparent;
+}
+
+/* End Nav Bullets */
+/* Start Landing Page */
+.landing-page {
+    min-height: 100vh;
+    background-image: url("../img/01.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    transition: opacity 0.5s ease-in-out, background-image 0.5s ease-in-out;
+    will-change: background-image;
+}
+
+.landing-page .overlay {
+    background-color: black;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    z-index: 1;
+}
+
+.header-area {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    display: flex;
+    padding: 10px;
+}
+
+.header-area .logo {
+    width: 300px;
+    padding: 15px;
+    font-weight: bold;
+}
+
+
+.header-area .links-container{
+    width: 100%;
+}
+
+.header-area .links {
+    list-style: none;
+    padding-left: 0;
+    text-align: right;
+}
+
+.header-area .links li {
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 15px;
+    color: #fff;
+}
+
+.header-area .links li a {
+    text-decoration: none;
+    color: #fff;
+    padding: 5px;
+    transition: .3s;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+    will-change: transform, color;
+}
+
+.header-area .toggle-menu{
+    background: none;
+    border: none;
+    width: 30px;
+    cursor: pointer;
+} 
+
+.header-area .toggle-menu:focus{
+    outline: none;
+}
+
+.header-area .toggle-menu span{
+    display: block;
+    background-color: #fff;
+    height: 2px;
+    margin-bottom: 4px;
+}
+/* .header-area .links li a::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: var(--main-color);
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease-in-out;
+} */
+
+.header-area .links li a:hover::before,
+.header-area .links li a.active::before {
+    width: 100%;
+}
+
+/* .header-area .links li a.active, */
+.header-area .links li a:hover {
+    color: var(--main-color);
+    transform: translateY(-2px);
+    will-change: transform, color;
+}
+
+.introduction-text {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    color: #fff;
+    text-align: center;
+    width: 100%;
+}
+
+.introduction-text h1 {
+    font-size: 35px;
+    margin: 0 0 12px;
+}
+
+.introduction-text h1 span {
+    color: var(--main-color);
+}
+
+.introduction-text p {
+    line-height: 1.5;
+    font-size: 20px;
+    margin: 0;
+}
+
+.button {
+    background-color: var(--main-color);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 30px;
+    margin-top: 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    display: block;
+    width: fit-content;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    will-change: transform;
+}
+
+/* End Landing Page */
+/* Start About Us */
+.about-us {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+}
+
+.about-us .info-box {
+    flex: 1;
+    padding: 30px;
+}
+
+.about-us .info-box h2 {
+    font-weight: bold;
+    font-size: 30px;
+    color: var(--main-color);
+    margin: 0 0 10px;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.about-us:hover .info-box h2 {
+    color: #333;
+    will-change: color;
+}
+
+.about-us .info-box p {
+    line-height: 1.8;
+    color: #767676;
+    margin: 0;
+}
+
+.about-us .image-box {
+    flex: 1;
+    text-align: center;
+}
+
+.about-us .image-box img {
+    width: 250px;
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+.about-us .image-box img:hover {
+    transform: scale(1.05);
+}
+
+/* End About Us */
+/* Start Our Skills */
+.skills {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #cdcdcd;
+}
+
+.skills h2 {
+    font-weight: bold;
+    font-size: 30px;
+    color: var(--main-color);
+    margin: 0 0 50px;
+    text-align: center;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.skills:hover h2 {
+    color: #333;
+    will-change: color;
+}
+
+.skills .skill-box {
+    background-color: #fff;
+    display: flex;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+}
+
+.skills .skill-box:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    will-change: transform;
+}
+
+.skills .skill-box .skill-name {
+    font-weight: bold;
+    width: 140px;
+    text-align: center;
+    line-height: 30px;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.skills .skill-box:hover .skill-name {
+    color: var(--main-color);
+    will-change: color;
+}
+
+.skills .skill-box .skill-progress {
+    height: 30px;
+    width: 100%;
+    background-color: #f2f2f2;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.skills .skill-box .skill-progress span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background-color: var(--main-color);
+    transition: width .5s linear;
+    will-change: width;
+}
+
+.skills .skill-box .skill-progress span::after {
+    content: attr(data-progress);
+    position: relative;
+    right: -100%;
+    padding: 5px;
+    color: var(--main-color);
+    top: 7px;
+    padding: 7px;
+}
+
+/* End Our Skills */
+/* Start Gallery */
+.gallery {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.gallery h2 {
+    font-weight: bold;
+    font-size: 30px;
+    color: var(--main-color);
+    margin: 0 0 50px;
+    text-align: center;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.gallery:hover h2 {
+    color: #333;
+    will-change: color;
+}
+
+.gallery .images-box {
+    text-align: center;
+
+}
+
+.gallery .images-box img {
+    width: 200px;
+    padding: 3px;
+    background-color: #f6f6f6;
+    border: 1px solid #ccc;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+}
+
+.gallery .images-box img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    will-change: transform;
+}
+
+.popup-overlay {
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.7);
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 111224;
+    will-change: opacity;
+}
+
+.popup-box {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    z-index: 111225;
+    will-change: transform;
+}
+
+.popup-box h3 {
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 20px;
+    color: var(--main-color);
+
+}
+
+.popup-box img {
+    max-width: 100%;
+}
+
+.fa-spin {
+    animation-name: fa-spin;
+    animation-duration: var(--fa-animation-duration, 2s);
+    animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+    animation-timing-function: var(--fa-animation-timing, linear)
+}
+
+.close-button {
+    position: absolute;
+    top: -15px;
+    right: 15px;
+    background-color: var(--main-color);
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: Arial, Tahoma;
+    border-radius: 50%;
+    will-change: transform;
+    transition: transform 0.3s ease;
+}
+
+.close-button:hover {
+    transform: scale(1.1);
+}
+
+/* End Gallery */
+/* Start Timeline */
+.timeline {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #cdcdcd;
+}
+
+.timeline .timeline-content {
+    position: relative;
+    overflow: hidden;
+}
+
+.timeline .timeline-content::before {
+    content: "";
+    width: 2px;
+    height: 100%;
+    background-color: var(--main-color);
+    position: absolute;
+    left: 50%;
+    margin-left: -1px;
+    top: 0;
+}
+
+.timeline h2 {
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 20px;
+    color: var(--main-color);
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.timeline:hover h2 {
+    color: #333;
+    will-change: color;
+}
+
+.timeline .timeline-content .year {
+    margin: 20px auto;
+    width: 50px;
+    background-color: var(--main-color);
+    position: relative;
+    z-index: 2;
+    border-radius: 4px;
+    text-align: center;
+    color: #fff;
+    padding: 2px 5px;
+    font-weight: bold;
+}
+
+.timeline .timeline-content .left,
+.timeline .timeline-content .right {
+    width: calc(50% - 25px);
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.timeline .timeline-content .left {
+    float: left;
+}
+
+.timeline .timeline-content .left::before {
+    right: -35px;
+}
+
+.timeline .timeline-content .right {
+    float: right;
+}
+
+.timeline .timeline-content .right::before {
+
+    left: -34px;
+}
+
+.timeline .timeline-content .left::before,
+.timeline .timeline-content .right::before {
+    content: "";
+    width: 14px;
+    height: 14px;
+    background-color: #fff;
+    border: 3px solid var(--main-color);
+    position: absolute;
+    border-radius: 50%;
+    top: 20px;
+}
+
+.timeline .timeline-content .content {
+    padding: 20px;
+    background-color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+}
+
+.timeline .timeline-content .content:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.timeline .timeline-content .content h3 {
+    font-weight: bold;
+    color: var(--main-color);
+    margin: 0 0 10px;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.timeline .timeline-content .content:hover h3 {
+    color: #333;
+    will-change: color;
+}
+
+.timeline .timeline-content .content p {
+    color: #666;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.clearfix {
+    clear: both;
+}
+
+.timeline .timeline-content .left .content::before {
+    content: "";
+    border-style: solid;
+    border-width: 10px;
+    border-color: transparent transparent transparent #fff;
+    height: 0;
+    width: 0;
+    position: absolute;
+    right: -19px;
+    top: 20px;
+}
+
+.timeline .timeline-content .right .content::before {
+    content: "";
+    border-style: solid;
+    border-width: 10px;
+    border-color: transparent #fff transparent transparent;
+    height: 0;
+    width: 0;
+    position: absolute;
+    left: -19px;
+    top: 20px;
+}
+
+/* End Timeline */
+/* Start Features */
+.features {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.features h2 {
+    font-weight: bold;
+    font-size: 30px;
+    color: var(--main-color);
+    margin: 0 0 60px;
+    text-align: center;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.features:hover h2 {
+    color: #333;
+    will-change: color;
+}
+
+.features .feat-box {
+    width: calc(100% /3);
+    float: left;
+    text-align: center;
+    margin-bottom: 40px;
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+.features .feat-box:hover {
+    transform: translateY(-5px);
+    will-change: transform;
+}
+
+.features .feat-box img {
+    width: 96px;
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+.features .feat-box:hover img {
+    transform: scale(1.1);
+}
+
+.features .feat-box h4 {
+    font-size: 22px;
+    margin: 15px 0 40px;
+    position: relative;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.features .feat-box:hover h4 {
+    color: var(--main-color);
+    will-change: color;
+}
+
+.features .feat-box h4::before {
+    content: "";
+    width: 40px;
+    height: 2px;
+    background-color: var(--main-color);
+    position: absolute;
+    left: 50%;
+    margin-left: -20px;
+    bottom: -18px;
+
+}
+
+.features .feat-box p {
+    width: 80%;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* End Features */
+/* Start Testimonials */
+.testimonials {
+position: relative;
+padding-top: 80px;
+padding-bottom: 80px;
+overflow: hidden;
+}
+
+.testimonials::before {
+    content: "";
+    width: 50%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: var(--main-color);
+    height: 100%;
+}
+
+.testimonials::after {
+    content: "";
+    width: 50%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    background-color: #333;
+    height: 100%;
+}
+
+.testimonials h2 {
+    font-weight: bold;
+    font-size: 30px;
+    color: #fff;
+    margin: 0 0 30px;
+    text-align: left;
+    position: relative;
+    z-index: 2;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.testimonials:hover h2 {
+    color: var(--main-color);
+    will-change: color;
+}
+
+.testimonials .ts-box {
+    position: relative;
+    z-index: 2;
+    width: calc(98% / 3);
+    float: left;
+    background-color: #fff;
+    padding: 20px;
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+.testimonials .ts-box:hover {
+    transform: translateY(-5px);
+    will-change: transform;
+}
+
+.testimonials .ts-box:not(:last-of-type) {
+    margin-right: 1%;
+}
+
+.testimonials .ts-box>p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+    font-size: 18px;
+    color: #333;
+    font-style: italic;
+
+}
+
+.testimonials .ts-box .person-info {
+overflow: hidden;
+}
+
+.testimonials .ts-box .person-info img {
+height: 80px;
+width: 80px;
+float: left;
+border-radius: 50%;
+margin-right: 20px;
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+.testimonials .ts-box:hover .person-info img {
+    transform: scale(1.1);
+}
+
+.testimonials .ts-box .person-info h4 {
+    margin: 14px 0 10px;
+    font-size: 20px;
+    transition: color 0.3s ease;
+    will-change: color;
+}
+
+.testimonials .ts-box:hover .person-info h4 {
+    color: var(--main-color);
+    will-change: color;
+}
+
+.testimonials .ts-box .person-info p {
+    margin: 0;
+    color: #333;
+}
+
+/* End Testimonials */
+/* Start Contact Us */
+.contact{
+    min-height: 600px;
+    background-image: url(../img/contact-us.jpg);
+    background-size: cover;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    position: relative;
+}
+.contact .overlay{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, .6);
+
+}
+.contact h2{
+    font-weight: bold;
+    font-size: 30px;
+    color: var(--main-color);
+    margin: 0 0 60px;
+    text-align: center;
+}
+.contact .container{
+    position: relative;
+    z-index: 2;
+}
+.contact form{
+    overflow: hidden;
+    max-width: 800px;
+    margin: auto;
+}
+.contact form .left{
+    float: left;
+    width: 49%;
+}
+.contact form .right{
+    float: right;
+    width: 49%;
+}
+.contact form input:not([type="submit"]),
+.contact form textarea{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    background-color: rgba(218, 218, 218, 0.456);
+    border-radius: 6px;
+}
+.contact form input:not([type="submit"]):focus,
+.contact form textarea:focus{
+    border: 1px solid var(--main-color);
+    outline: none;
+}
+.contact form input{
+    height: 40px;
+
+}
+.contact form textarea{
+    height: 150px;
+    resize: none;
+} 
+.contact form textarea:focus::-webkit-input-placeholder,
+.contact form input:not([type="submit"]):focus::-webkit-input-placeholder{
+    opacity: 0;
+    transition: .5s;
+    
+}
+.contact form textarea:focus::-ms-input-placeholder,
+.contact form input:not([type="submit"]):focus::-ms-input-placeholder{
+    opacity: 0;
+    transition: .5s;
+
+}
+.contact form textarea:focus::placeholder,
+.contact form input:not([type="submit"]):focus::placeholder{
+    opacity: 0;
+    transition: .5s;
+
+}
+
+.contact form input[type="submit"]{
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    border-radius: 6px;
+    transition: .5s;
+}
+.contact form input[type="submit"]:hover{
+    background-color: var(--main-color);
+    color: #fff;
+    border: 1px solid var(--main-color);
+    outline: 1px solid var(--main-color);
+}
+/* End Contact Us */
+/* Start Footer */
+.footer{
+    background-color: var(--main-color);
+    color: #eee;
+    padding: 15px;
+    text-align: center;
+}
+.footer a{
+    /* text-decoration: none; */
+    color: #fff;
+}
+/* End Footer */
+@keyframes fa-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(1turn)
+    }
+}
+
+/* Responsive: Tablets and Mobile */
+@media (max-width: 1200px) {
+    .container {
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .header-area {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .header-area .logo {
+        width: auto;
+        padding: 10px 0;
+    }
+
+    .header-area .links {
+        text-align: center;
+        padding-right: 0;
+        margin-top: 8px;
+    }
+
+    .introduction-text h1 {
+        font-size: 30px;
+    }
+
+    .introduction-text p {
+        font-size: 18px;
+    }
+
+    .about-us {
+        flex-direction: column;
+    }
+
+    .about-us .image-box {
+        margin-top: 20px;
+    }
+
+    .skills .skill-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .skills .skill-box .skill-name {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 8px;
+    }
+
+    .gallery .images-box img {
+        width: 45%;
+    }
+
+    /* Timeline: stack items and move line to the left */
+    .timeline .timeline-content::before {
+        left: 20px;
+        margin-left: 0;
+    }
+
+    .timeline .timeline-content .left,
+    .timeline .timeline-content .right {
+        width: 100%;
+        float: none;
+    }
+
+    .timeline .timeline-content .left::before,
+    .timeline .timeline-content .right::before {
+        left: 13px;
+        right: auto;
+    }
+
+    .timeline .timeline-content .left .content::before,
+    .timeline .timeline-content .right .content::before {
+        left: 20px;
+        right: auto;
+        border-color: transparent #fff transparent transparent;
+    }
+    .testimonials .ts-box {
+        width: 100% !important;
+        float: none !important;
+        margin-bottom: 20px;
+    }
+    .testimonials .ts-box:not(:last-of-type) {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 992px) {
+    .header-area .toggle-menu {
+        display: block !important;
+        position: absolute;
+        right: 20px;
+        top: 20px;
+    }
+    .header-area .links {
+        display: none;
+    }
+    .header-area .links.show {
+        display: block;
+    }
+    .header-area .links li {
+        display: block;
+        margin: 10px 0;
+        text-align: left;
+    }
+}
+@media (min-width: 993px) {
+    .header-area .toggle-menu {
+        display: none !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-area .toggle-menu {
+        display: block !important;
+    }
+    .header-area .links {
+        display: none;
+        transition: all 0.3s;
+    }
+    .header-area .links.show {
+        display: block;
+    }
+    .header-area .links li {
+        display: block;
+        margin: 10px 0;
+        text-align: left;
+    }
+
+    .introduction-text h1 {
+        font-size: 24px;
+    }
+
+    .introduction-text p {
+        font-size: 16px;
+    }
+
+    .gallery .images-box img {
+        width: 100%;
+    }
+
+    .about-us .image-box img {
+        width: 200px;
+    }
+
+    .skills h2,
+    .gallery h2,
+    .timeline h2,
+    .features h2,
+    .testimonials h2 {
+        font-size: 26px;
+    }
+    
+    .nav-bullets {
+        display: none !important;
+    }
+    
+    .setting-box {
+        width: 180px;
+    }
+    .testimonials .ts-box {
+        width: 100% !important;
+        float: none !important;
+        margin-bottom: 20px;
+    }
+    .testimonials .ts-box:not(:last-of-type) {
+        margin-right: 0;
+    }
+    .setting-box .bullets-option {
+        display: none !important;
+    }
+    .features .feat-box {
+        width: 100% !important;
+        float: none !important;
+        margin-bottom: 20px;
+    }
+    .setting-box .option-box:has(.bullets-option) {
+        display: none !important;
+    }
+    .setting-box .toggle-setting {
+        opacity: 0.3;
+        filter: grayscale(1);
+    }
+}
+
+/* Start Grid System */
+@media(min-width: 576px){ /* Small Devices => Landscape Phone */
+    .container{
+        max-width: 540px;
+    }
+
+}
+@media(min-width: 768px){ /* Medium Devices => Tablets */
+    .container{
+        max-width: 720px;
+    }
+
+}
+@media(min-width: 992px){ /* Desktops */
+    .container{
+        max-width: 960px;
+    }
+
+}
+@media(min-width: 1200px){ /* Large Screen */
+    .container{
+        max-width: 1140px;
+    }
+
+}
+/* End Grid System */
+
+@media (max-width: 1199px) {
+    .timeline .timeline-content .left .content::before,
+    .timeline .timeline-content .right .content::before {
+        display: none;
+    }
+}
+
+@media (max-width: 992px) {
+    .timeline .timeline-content::before {
+        display: none;
+    }
+    .nav-bullets {
+        display: none !important;
+    }
+}

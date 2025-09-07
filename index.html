@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Special Design - Creative Agency Website with interactive features and modern design">
+    <meta name="keywords" content="web design, creative agency, interactive website, modern design">
+    <meta name="author" content="Special Design Team">
+    <title>Special Design</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="css/master.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Start Settings box -->
+    <div class="setting-box">
+        <div class="toggle-setting" role="button" tabindex="0" aria-label="Toggle Settings">
+            <i class="fa fa-gear" aria-hidden="true"></i>
+        </div>
+        <div class="setting-container">
+            <div class="option-box">
+                <h4>Color</h4>
+                <ul class="colors-list" role="list">
+                    <li class="active" data-color="#ff9800" role="listitem" aria-label="Orange color"></li>
+                    <li data-color="#e91e63" role="listitem" aria-label="Pink color"></li>
+                    <li data-color="#009688" role="listitem" aria-label="Teal color"></li>
+                    <li data-color="#03a9f4" role="listitem" aria-label="Blue color"></li>
+                    <li data-color="#4caf50" role="listitem" aria-label="Green color"></li>
+                </ul>
+            </div>
+            <div class="option-box">
+                <h4>Random Background</h4>
+                <div class="random-backgrounds">
+                    <span class="yes active" data-background="yes">YES</span>
+                    <span class="no" data-background="no">NO</span>
+                </div>
+            </div>
+            <div class="option-box">
+                <h4>Show Bullets</h4>
+                <div class="bullets-option">
+                    <span class="yes active" data-display="show" style="    padding-left: 5.25px;">SHOW</span>
+                    <span class="no" data-display="hide">HIDE</span>
+                </div>
+            </div>
+            <button class="reset-options">Reset Options</button>
+        </div>
+    </div>
+    <!-- End Settings box -->
+    <!-- Start Nav Bullets -->
+    <nav class="nav-bullets" role="navigation" aria-label="Section Navigation">
+        <div class="bullets" data-section=".about-us" role="button" tabindex="0" aria-label="Go to About Us section">
+            <div class="tooltip">About Us</div>
+        </div>
+        <div class="bullets" data-section=".skills" role="button" tabindex="0" aria-label="Go to Skills section">
+            <div class="tooltip">Skills</div>
+        </div>
+        <div class="bullets" data-section=".gallery" role="button" tabindex="0" aria-label="Go to Gallery section">
+            <div class="tooltip">Gallery</div>
+        </div>
+        <div class="bullets" data-section=".timeline" role="button" tabindex="0" aria-label="Go to Timeline section">
+            <div class="tooltip">Timeline</div>
+        </div>
+        <div class="bullets" data-section=".features" role="button" tabindex="0" aria-label="Go to Features section">
+            <div class="tooltip">Features</div>
+        </div>
+        <div class="bullets" data-section=".testimonials" role="button" tabindex="0"
+            aria-label="Go to Testimonials section">
+            <div class="tooltip">Testimonials</div>
+        </div>
+        <div class="bullets contact-bullet" data-section=".contact" role="button" tabindex="0"
+            aria-label="Go to Testimonials section">
+            <div class="tooltip">Contact</div>
+        </div>
+    </nav>
+    <!-- End Nav Bullets -->
+    <!-- Start Landing Page -->
+    <div class="landing-page">
+        <div class="container">
+            <div class="overlay"></div>
+            <div class="header-area">
+                <div class="logo">Special Design</div>
+                <div class="links-container">
+                    <ul class="links" role="list">
+                        <li role="listitem"><a href="#" data-section=".about-us">About</a></li>
+                        <li role="listitem"><a href="#" data-section=".skills">Skills</a></li>
+                        <li role="listitem"><a href="#" data-section=".gallery">Gallery</a></li>
+                        <li role="listitem"><a href="#" data-section=".timeline">Timeline</a></li>
+                        <li role="listitem"><a href="#" data-section=".features">Features</a></li>
+                        <li role="listitem"><a href="#" data-section=".testimonials">Testimonials</a></li>
+                        <li role="listitem"><a href="#" data-section=".contact">Contact</a></li>
+                    </ul>
+                    <button class="toggle-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="introduction-text">
+            <h1>We Are <span>Creative</span> Agency</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos in, provident soluta voluptas omnis rerum
+                aut porro ducimus harum!</p>
+        </div>
+    </div>
+    <!-- End Landing Page -->
+
+    <!-- Start About Us -->
+    <div class="container">
+        <div class="about-us">
+            <div class="info-box">
+                <h2>About Us</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus, reprehenderit. Beatae,
+                    consequuntur ex in culpa, dicta adipisci aut tenetur, numquam sapiente a provident iusto
+                    necessitatibus laboriosam nihil? Laudantium, libero a!</p>
+            </div>
+            <div class="image-box">
+                <img src="img/About_Us.jpg" alt="About Us Image" loading="lazy">
+            </div>
+        </div>
+    </div>
+    <!-- End About Us -->
+    <!-- Start Our Skills -->
+    <div class="skills">
+        <div class="container">
+            <h2>Our Skills</h2>
+            <div class="skill-box">
+                <div class="skill-name">HTML</div>
+                <div class="skill-progress">
+                    <span data-progress="95%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name">CSS</div>
+                <div class="skill-progress">
+                    <span data-progress="80%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name">JS</div>
+                <div class="skill-progress">
+                    <span data-progress="70%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name">PYTHON</div>
+                <div class="skill-progress">
+                    <span data-progress="60%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name">PHP</div>
+                <div class="skill-progress">
+                    <span data-progress="50%"></span>
+                </div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name">MYSQL</div>
+                <div class="skill-progress">
+                    <span data-progress="50%"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Our Skills -->
+    <!-- Start Gallery -->
+    <div class="gallery">
+        <div class="container">
+            <h2>Our Gallery</h2>
+            <div class="images-box">
+                <img src="img/back1.jpg" alt="Gallery Image One" loading="lazy">
+                <img src="img/back2.jpg" alt="Gallery Image Two" loading="lazy">
+                <img src="img/back3.jpg" alt="Gallery Image Three" loading="lazy">
+                <img src="img/back4.jpg" alt="Gallery Image Four" loading="lazy">
+                <img src="img/back5.jpg" alt="Gallery Image Five" loading="lazy">
+                <img src="img/back6.jpg" alt="Gallery Image Six" loading="lazy">
+                <img src="img/back7.jpg" alt="Gallery Image Seven" loading="lazy">
+                <img src="img/back8.jpg" alt="Gallery Image Eight" loading="lazy">
+                <img src="img/back9.jpg" alt="Gallery Image Nine" loading="lazy">
+                <img src="img/back10.jpg" alt="Gallery Image Ten" loading="lazy">
+            </div>
+        </div>
+    </div>
+    <!-- End Gallery -->
+    <!-- Start Timeline -->
+    <div class="timeline">
+        <div class="container">
+            <h2>Timeline</h2>
+            <div class="timeline-content">
+                <div class="year">2025</div>
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil dolorem, ab tempore delectus
+                            ut dolore qui, voluptatibus, neque commodi facere dignissimos. Nesciunt amet provident
+                            molestias voluptatem reiciendis sed adipisci dolor.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil dolorem, ab tempore delectus
+                            ut dolore qui, voluptatibus, neque commodi facere dignissimos. Nesciunt amet provident
+                            molestias voluptatem reiciendis sed adipisci dolor.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+
+
+                <div class="year">2023</div>
+
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil dolorem, ab tempore delectus
+                            ut dolore qui, voluptatibus, neque commodi facere dignissimos. Nesciunt amet provident
+                            molestias voluptatem reiciendis sed adipisci dolor.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil dolorem, ab tempore delectus
+                            ut dolore qui, voluptatibus, neque commodi facere dignissimos. Nesciunt amet provident
+                            molestias voluptatem reiciendis sed adipisci dolor.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+
+
+                <div class="year">2021</div>
+
+                <div class="right">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil dolorem, ab tempore delectus
+                            ut dolore qui, voluptatibus, neque commodi facere dignissimos. Nesciunt amet provident
+                            molestias voluptatem reiciendis sed adipisci dolor.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+        </div>
+    </div>
+    <!-- End Timeline -->
+    <!-- Start Features -->
+    <div class="features">
+        <h2>Our Features</h2>
+        <div class="container">
+            <div class="feat-box">
+                <img src="img/icon1.png" alt="Development Icon" loading="lazy">
+                <h4>Development</h4>
+                <p>We are professional marketeers, we will do anything you imagine in no time</p>
+            </div>
+            <div class="feat-box">
+                <img src="img/icon2.png" alt="Marketing Icon" loading="lazy">
+                <h4>Marketing</h4>
+                <p>We are professional marketeers, we will do anything you imagine in no time</p>
+            </div>
+            <div class="feat-box">
+                <img src="img/icon3.png" alt="Hosting Icon" loading="lazy">
+                <h4>Hosting</h4>
+                <p>We are professional marketeers, we will do anything you imagine in no time</p>
+            </div>
+            <div class="feat-box">
+                <img src="img/icon4.png" alt="Database Icon" loading="lazy">
+                <h4>Database</h4>
+                <p>We are professional marketeers, we will do anything you imagine in no time</p>
+            </div>
+            <div class="feat-box">
+                <img src="img/icon5.png" alt="Cloud and Servers Icon" loading="lazy">
+                <h4>Cloud and Servers</h4>
+                <p>We are professional marketeers, we will do anything you imagine in no time</p>
+            </div>
+            <div class="feat-box">
+                <img src="img/icon6.png" alt="SEO Icon" loading="lazy">
+                <h4>SEO</h4>
+                <p>We are professional marketeers, we will do anything you imagine in no time</p>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+    <!-- End Features -->
+    <!-- Start Testimonials -->
+    <div class="testimonials">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="ts-box">
+                <div class="person-info">
+                    <img src="img/personal1.jpg" alt="Nada - CEO" loading="lazy">
+                    <h4>Nada</h4>
+                    <p>CEO At Company</p>
+                    <p>I am very happy with the product its Amazing and I receive it very fast and the price was
+                        Amazing.</p>
+                </div>
+            </div>
+            <div class="ts-box">
+                <div class="person-info">
+                    <img src="img/personal2.jpg" alt="Ahmad - Social Relations Department Head" loading="lazy">
+                    <h4>Ahmad</h4>
+                    <p>Social Relations Department Head</p>
+                    <p>I am very happy with the product its Amazing and I receive it very fast and the price was
+                        Amazing.</p>
+                </div>
+            </div>
+            <div class="ts-box">
+                <div class="person-info">
+                    <img src="img/personal3.jpg" alt="Carl - Marketing" loading="lazy">
+                    <h4>Carl</h4>
+                    <p>Marketing</p>
+                    <p>I am very happy with the product its Amazing and I receive it very fast and the price was
+                        Amazing.</p>
+                </div>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+    <!-- End Testimonials -->
+    <!-- Start Contact Us -->
+    <div class="contact">
+        <div class="overlay"></div>
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form action="">
+                <div class="left">
+                    <input type="text" placeholder="Enter Your Name" name="username">
+                    <input type="text" placeholder="Enter Your Phone" name="phone">
+                    <input type="email" placeholder="Enter Your Email" name="email">
+                    <input type="text" placeholder="Subject" name="subject">
+                </div>
+                <div class="right">
+                    <textarea name="message" placeholder="Your Message"></textarea>
+                    <input type="submit" value="Send">
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- End Contact Us -->
+    <!-- Start Footer -->
+    <div class="footer">Created With love By <a href="https://alialhamawy.github.io/Acounts/">Ali AL-Hamawy</a></div>
+    <!-- End Footer -->
+    <script src="js/master.js"></script>
+</body>
+
+</html>
